@@ -1,1 +1,3 @@
-name = "login from feature update"
+name = "login from feature auth"
+
+title = "Authorization allowed"
